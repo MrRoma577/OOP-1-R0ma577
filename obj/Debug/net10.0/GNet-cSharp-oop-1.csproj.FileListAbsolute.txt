@@ -1,0 +1,15 @@
+C:\Users\Main\source\repos\GNet-cSharp-oop-1.sol\GNet-cSharp-oop-1\bin\Debug\net10.0\GNet-cSharp-oop-1.exe
+C:\Users\Main\source\repos\GNet-cSharp-oop-1.sol\GNet-cSharp-oop-1\bin\Debug\net10.0\GNet-cSharp-oop-1.deps.json
+C:\Users\Main\source\repos\GNet-cSharp-oop-1.sol\GNet-cSharp-oop-1\bin\Debug\net10.0\GNet-cSharp-oop-1.runtimeconfig.json
+C:\Users\Main\source\repos\GNet-cSharp-oop-1.sol\GNet-cSharp-oop-1\bin\Debug\net10.0\GNet-cSharp-oop-1.dll
+C:\Users\Main\source\repos\GNet-cSharp-oop-1.sol\GNet-cSharp-oop-1\bin\Debug\net10.0\GNet-cSharp-oop-1.pdb
+C:\Users\Main\source\repos\GNet-cSharp-oop-1.sol\GNet-cSharp-oop-1\obj\Debug\net10.0\GNet-cSharp-oop-1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Main\source\repos\GNet-cSharp-oop-1.sol\GNet-cSharp-oop-1\obj\Debug\net10.0\GNet-cSharp-oop-1.AssemblyInfoInputs.cache
+C:\Users\Main\source\repos\GNet-cSharp-oop-1.sol\GNet-cSharp-oop-1\obj\Debug\net10.0\GNet-cSharp-oop-1.AssemblyInfo.cs
+C:\Users\Main\source\repos\GNet-cSharp-oop-1.sol\GNet-cSharp-oop-1\obj\Debug\net10.0\GNet-cSharp-oop-1.csproj.CoreCompileInputs.cache
+C:\Users\Main\source\repos\GNet-cSharp-oop-1.sol\GNet-cSharp-oop-1\obj\Debug\net10.0\GNet-cSharp-oop-1.dll
+C:\Users\Main\source\repos\GNet-cSharp-oop-1.sol\GNet-cSharp-oop-1\obj\Debug\net10.0\refint\GNet-cSharp-oop-1.dll
+C:\Users\Main\source\repos\GNet-cSharp-oop-1.sol\GNet-cSharp-oop-1\obj\Debug\net10.0\GNet-cSharp-oop-1.pdb
+C:\Users\Main\source\repos\GNet-cSharp-oop-1.sol\GNet-cSharp-oop-1\obj\Debug\net10.0\GNet-cSharp-oop-1.genruntimeconfig.cache
+C:\Users\Main\source\repos\GNet-cSharp-oop-1.sol\GNet-cSharp-oop-1\obj\Debug\net10.0\ref\GNet-cSharp-oop-1.dll
+C:\Users\Main\source\repos\GNet-cSharp-oop-1.sol\GNet-cSharp-oop-1\obj\Debug\net10.0\GNet-cSh.3BAB9969.Up2Date
